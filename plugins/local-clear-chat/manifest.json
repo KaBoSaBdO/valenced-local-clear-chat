@@ -1,0 +1,20 @@
+{
+	"format": 1,
+	"id": "local.clear-chat",
+	"name": "Local Clear Chat",
+	"description": "Locally hide messages in a DM or channel on this device only using /clearlocal and /restorelocal, with zero server requests.",
+	"author": "Local Clear Chat",
+	"icon": "TrashIcon",
+	"version": "1.0.0",
+	"dependencies": {
+		"valenced.api": {
+			"version": ">=1 <2"
+		},
+		"discord": {
+			"version": "*"
+		}
+	},
+	"dist": {
+		"script": "index.js"
+	}
+}
