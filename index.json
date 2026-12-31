@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "name": "Local Clear Chat Repository",
+  "description": "Valenced plugin repository hosting Local Clear Chat.",
+  "plugins": {
+    "local.clear-chat": {
+      "name": "Local Clear Chat",
+      "description": "Locally hide messages in a DM or channel on this device only using /clearlocal and /restorelocal, with zero server requests.",
+      "author": "Local Clear Chat",
+      "icon": "TrashIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://raw.githubusercontent.com/KaBoSaBdO/valenced-local-clear-chat/gh-pages/pool/local.clear-chat@1.0.0.zip",
+          "sha256": "315b9085deadafd558d737586035cb3b841e01b38dbc11a77231e2b2a4340eb6",
+          "size": 3908,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    }
+  }
+}
